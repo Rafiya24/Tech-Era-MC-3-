@@ -1,0 +1,70 @@
+.bg-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.courses-container {
+  height: 70vh;
+  width: 80vw;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  list-style-type: none;
+  padding: 30px;
+}
+.list-item {
+  height: 100px;
+  width: 150px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+  margin: 4px;
+}
+.course-logo {
+  height: 90px;
+  width: 60px;
+}
+.course-name {
+  font-size: 20px;
+  font-weight: bold;
+  font-family: roboto;
+  color: #1e293b;
+}
+
+.failure-container {
+  height: 800px;
+  width: 950px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.failure-img {
+  width: 500px;
+  height: 600px;
+}
+.failure-heading {
+  font-family: roboto;
+  font-size: 30px;
+  color: #475569;
+}
+.failure-para {
+  font-family: roboto;
+  font-size: 25px;
+  color: #64748b;
+}
+.button {
+  height: 40px;
+  width: 80px;
+  background-color: #4656a1;
+  font-size: 13px;
+  font-family: roboto;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+}

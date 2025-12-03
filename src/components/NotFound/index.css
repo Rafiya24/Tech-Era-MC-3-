@@ -1,0 +1,32 @@
+.not-found-failure-container {
+  height: 800px;
+  width: 950px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.not-found-failure-img {
+  width: 500px;
+  height: 600px;
+}
+.not-found-failure-heading {
+  font-family: roboto;
+  font-size: 30px;
+  color: #475569;
+}
+.not-found-failure-para {
+  font-family: roboto;
+  font-size: 25px;
+  color: #64748b;
+}
+.not-found-button {
+  height: 40px;
+  width: 80px;
+  background-color: #4656a1;
+  font-size: 13px;
+  font-family: roboto;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+}

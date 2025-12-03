@@ -1,0 +1,66 @@
+.the-item-container {
+  height: 90vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.thumnail {
+  height: 560px;
+  width: 85vw;
+  box-shadow: 0 0 10px 4px #e8e8e8;
+  display: flex;
+  justify-content: space-between;
+  padding: 7px;
+  align-items: center;
+}
+.sub-thumnail {
+  display: flex;
+  flex-direction: column;
+  margin-left: 10px;
+  height: 50vh;
+  width: 50vw;
+  padding: 15px;
+}
+.each-item-heading {
+  font-size: 40px;
+  font-family: roboto;
+  color: #1e293b;
+}
+.each-item-para {
+  font-size: 25px;
+  font-family: roboto;
+  color: #475569;
+}
+.item-failure-container {
+  height: 800px;
+  width: 950px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.item-failure-img {
+  width: 500px;
+  height: 600px;
+}
+.item-failure-heading {
+  font-family: roboto;
+  font-size: 30px;
+  color: #475569;
+}
+.item-failure-para {
+  font-family: roboto;
+  font-size: 25px;
+  color: #64748b;
+}
+.item-button {
+  height: 40px;
+  width: 80px;
+  background-color: #4656a1;
+  font-size: 13px;
+  font-family: roboto;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+}
